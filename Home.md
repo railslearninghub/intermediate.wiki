@@ -52,8 +52,8 @@ References:
 
 ### Session 2: Authentication and Authorization
 
-* [[Exercise 1 - Signing up|/sessions/1/sign_up_exercise.pdf]]
-* [[Exercise 2 - Refactoring Reservations|/sessions/1/refactoring_reservations_exercise.pdf]]
+* [[Exercise 1 - Signing up|/sessions/2/sign_up_exercise.pdf]]
+* [[Exercise 2 - Refactoring Reservations|/sessions/2/refactoring_reservations_exercise.pdf]]
 
 References:
 
