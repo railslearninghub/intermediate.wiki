@@ -33,6 +33,7 @@ After you extracted the sources, change to project directory and execute these c
 * [[Slides|/sessions/1/Eficode_Academy_Rails_Intermediate_Session_1.pdf]]
 * [[Exercise 1 - Factories|/sessions/1/exercise_1_factories.pdf]]
 * [[Exercise 2 - Shoulda|/sessions/1/exercise_2_shoulda.pdf]]
+* [[Session 1 Walkthrough]]
 
 References:
 
