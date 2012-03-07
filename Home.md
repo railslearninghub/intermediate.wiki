@@ -50,3 +50,23 @@ References:
 * [[Using >= Considered Harmful (or, What’s Wrong With >=)|http://yehudakatz.com/2010/08/21/using-considered-harmful-or-whats-wrong-with]]
 * [[Rdoc Documentation|http://rdoc.rubyforge.org/RDoc.html]]
 
+### Session 2: Authentication and Authorization
+
+* [[Exercise 1 - Signing up|/sessions/1/sign_up_exercise.pdf]]
+* [[Exercise 2 - Refactoring Reservations|/sessions/1/refactoring_reservations_exercise.pdf]]
+
+References:
+
+* [[Authentication from Scratch Railscast|http://railscasts.com/episodes/250-authentication-from-scratch]]
+* [[Devise|https://github.com/plataformatec/devise]]
+* [[Clearance|https://github.com/thoughtbot/clearance]]
+* [[How To Safely Store A Password|http://codahale.com/how-to-safely-store-a-password/]]
+* [[bcrypt-ruby|http://bcrypt-ruby.rubyforge.org/]]
+* [[has_secure_password|http://api.rubyonrails.org/classes/ActiveModel/SecurePassword/ClassMethods.html#method-i-has_secure_password]]
+* [[Singular resources|http://guides.rubyonrails.org/routing.html#singular-resources]]
+* [[Form tag helpers|http://api.rubyonrails.org/classes/ActionView/Helpers/FormTagHelper.html]]
+* [[Rails session stores|http://guides.rubyonrails.org/action_controller_overview.html#session]]
+* [[What Ruby’s ||= (Double Pipe / Or Equals) Really Does|http://www.rubyinside.com/what-rubys-double-pipe-or-equals-really-does-5488.html]]
+
+
+
