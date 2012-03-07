@@ -66,7 +66,7 @@ References:
 * [[Singular resources|http://guides.rubyonrails.org/routing.html#singular-resources]]
 * [[Form tag helpers|http://api.rubyonrails.org/classes/ActionView/Helpers/FormTagHelper.html]]
 * [[Rails session stores|http://guides.rubyonrails.org/action_controller_overview.html#session]]
-* [[What Ruby’s ||= (Double Pipe / Or Equals) Really Does|http://www.rubyinside.com/what-rubys-double-pipe-or-equals-really-does-5488.html]]
+* [What Ruby’s ||= (Double Pipe / Or Equals) Really Does](http://www.rubyinside.com/what-rubys-double-pipe-or-equals-really-does-5488.html)
 
 
 
