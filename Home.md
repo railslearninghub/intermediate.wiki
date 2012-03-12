@@ -52,6 +52,8 @@ References:
 
 ### Session 2: Authentication and Authorization
 
+* [[Slides|/sessions/2/Eficode_Academy_Rails_Intermediate_Session_2.pdf]]
+* [[Session 2 Walkthrough]]
 * [[Exercise 1 - Signing up|/sessions/2/sign_up_exercise.pdf]]
 * [[Exercise 2 - Refactoring Reservations|/sessions/2/refactoring_reservations_exercise.pdf]]
 
