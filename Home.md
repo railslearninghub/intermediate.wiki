@@ -70,5 +70,33 @@ References:
 * [[Rails session stores|http://guides.rubyonrails.org/action_controller_overview.html#session]]
 * [What Ruby’s ||= (Double Pipe / Or Equals) Really Does](http://www.rubyinside.com/what-rubys-double-pipe-or-equals-really-does-5488.html)
 
+### Session 3: JavaScript, jQuery, Ajax
+
+* [[Slides|/sessions/3/Eficode_Academy_Rails_Intermediate_Session_3.pdf]]
+* Session 2 Walkthrough
+* [[Exercise 1 - Dynamic Search Term Placeholder|/sessions/3/search_placeholder_exercise.pdf]]
+* [[Exercise 2 - Ajax Search|/sessions/3/ajax_search_exercise.pdf]]
+
+References:
+
+* [The Secret Life of JavaScript Primitives](http://javascriptweblog.wordpress.com/2010/09/27/the-secret-life-of-javascript-primitives/)
+* [JavaScript Predefined Core Objects](https://developer.mozilla.org/en/JavaScript/Guide/Predefined_Core_Objects)
+* [JavaScript Coercion Demystified](http://webreflection.blogspot.com/2010/10/javascript-coercion-demystified.html)
+* [Douglas Crockford's Code Conventions for JavaScript](http://javascript.crockford.com/code.html)
+* [JSLint - The JavaScript Code Quality Tool](http://www.jslint.com/)
+* [Douglas Crockford's video lecture series on the history of JavaScript, its features, and its use](http://yuiblog.com/crockford/)
+* [jQuery](http://jquery.com/)
+* [Searchable jQuery Documentation](http://jqapi.com/)
+* [jQuery Fundamentals - Free online book](http://jqfundamentals.com/)
+* [Rails' jQuery Adapter](https://github.com/rails/jquery-ujs)
+* [Rails 3 Remote Links and Forms: A Definitive Guide](http://www.alfajango.com/blog/rails-3-remote-links-and-forms/)
+* [Rails 3 Remote Links and Forms Part 2: Data-type (with jQuery)](http://www.alfajango.com/blog/rails-3-remote-links-and-forms-data-type-with-jquery/)
+* [Handlebars template engine for JavaScript](http://handlebarsjs.com/)
+* [Rails' to_json](http://apidock.com/rails/ActiveRecord/Serialization/to_json)
+* [pjax](http://pjax.heroku.com/)
+* [pjax-rails](https://github.com/rails/pjax_rails)
+* [Introduction to BDD (style of testing used in Jasmine)](http://behaviour-driven.org/Introduction)
+* [Jasmine](http://pivotal.github.com/jasmine/)
+* [Jasminerice](https://github.com/bradphelan/jasminerice)
 
 
