@@ -73,7 +73,7 @@ References:
 ### Session 3: JavaScript, jQuery, Ajax
 
 * [[Slides|/sessions/3/Eficode_Academy_Rails_Intermediate_Session_3.pdf]]
-* [[Session 2 Walkthrough]]
+* [[Session 3 Walkthrough]]
 * [[Exercise 1 - Dynamic Search Term Placeholder|/sessions/3/search_placeholder_exercise.pdf]]
 * [[Exercise 2 - Ajax Search|/sessions/3/ajax_search_exercise.pdf]]
 
@@ -98,5 +98,29 @@ References:
 * [Introduction to BDD (style of testing used in Jasmine)](http://behaviour-driven.org/Introduction)
 * [Jasmine](http://pivotal.github.com/jasmine/)
 * [Jasminerice](https://github.com/bradphelan/jasminerice)
+
+
+### Session 4: Many-to-many Associations, Web Services
+
+* [[Slides|/sessions/4/Eficode_Academy_Rails_Intermediate_Session_4.pdf]]
+* [[Session 4 Walkthrough]]
+* [[Exercise 1 - Tag Page|/sessions/4/tag_page_exercise.pdf]]
+* [[Exercise 2 - Boo Covers|/sessions/4/book_covers_exercise.pdf]]
+
+References:
+
+* [has_and_belongs_to_many](http://guides.rubyonrails.org/association_basics.html#the-has_and_belongs_to_many-association)
+* [has_many :through](http://guides.rubyonrails.org/association_basics.html#the-has_many-through-association)
+* [Choosing Between has_many :through and has_and_belongs_to_many](http://guides.rubyonrails.org/association_basics.html#choosing-between-has_many-through-and-has_and_belongs_to_many)
+* [Shoulda matchers in functional tests](http://rubydoc.info/github/thoughtbot/shoulda-matchers/master/ActionController/TestCase)
+* [Google Books API](http://code.google.com/apis/books/)
+* [IO.read](http://www.ruby-doc.org/core-1.9.3/IO.html#method-c-read)
+* [ActiveSupport::JSON](http://api.rubyonrails.org/classes/ActiveSupport/JSON.html)
+* [Net::HTTP](http://www.ruby-doc.org/stdlib-1.9.3/libdoc/net/http/rdoc/Net/HTTP.html)
+* [rest-client - an alternative HTTP client](https://github.com/archiloque/rest-client)
+* [ActiveResource - a RESTful API client included in Rails](http://api.rubyonrails.org/classes/ActiveResource/Base.html)
+* [Mocha](http://mocha.rubyforge.org/)
+* [A Brief History of Mock Objects](http://www.mockobjects.com/2009/09/brief-history-of-mock-objects.html)
+
 
 
