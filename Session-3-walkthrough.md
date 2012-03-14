@@ -335,7 +335,7 @@ There are also practical issues here. One of them can be clearly seen, if we int
 
 In app/views/reservations/create.js.erb
 
-   $('#reservation-form').hidde();
+    $('#reservation-form').hidde();
 
 When we click the "Reserve" button, what happens? Nothing! There was a JavaScript error but we can't see it anywhere. It does not show up in the console. This can make things really difficult to debug.
 
@@ -613,7 +613,7 @@ We can actually execute jQuery against the fixture!
 
 We don't really want to test the fixture, though, we want to test our *JavaScript code*. So let's first pull that in by requiring it via the asset pipeline in books_spec.js:
 
-//= require books
+    //= require books
 
 The first interesting fact about books.js that we want to test is that when a query radio is clicked, it sets the placeholder text of the query field to its value. So let's add a spec for that:
 
