@@ -73,7 +73,7 @@ References:
 ### Session 3: JavaScript, jQuery, Ajax
 
 * [[Slides|/sessions/3/Eficode_Academy_Rails_Intermediate_Session_3.pdf]]
-* Session 2 Walkthrough
+* [[Session 2 Walkthrough]]
 * [[Exercise 1 - Dynamic Search Term Placeholder|/sessions/3/search_placeholder_exercise.pdf]]
 * [[Exercise 2 - Ajax Search|/sessions/3/ajax_search_exercise.pdf]]
 
