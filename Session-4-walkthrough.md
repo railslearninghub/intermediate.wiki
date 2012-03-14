@@ -394,15 +394,15 @@ Entering book information in the system is boring. The Internet is already full 
 
 The Google Books API is just what we need, just by typing in an ISBN, it can return to us the full details of a book in JSON. For example, the "Agile Web Development with Rails" book can be fetched with: 
 
-curl https://www.googleapis.com/books/v1/volumes?q=ISBN9781934356548
+    curl https://www.googleapis.com/books/v1/volumes?q=ISBN9781934356548
 
 We should make some kind of a client for the Google Books API, so that we don't need to do any HTTP requests from our models or controllers. This is exactly the kind of code that belongs to the lib directory (just like the IsbnValidator in the beginning of the basic course).
 
 Let's add a class there, in a file called lib/google_books_client.rb:
 
-class GoogleBooksClient
+    class GoogleBooksClient
 
-end
+    end
 
 So what should it do? Well, it should be able to return us a book from the Google API that matches a given ISBN. 
 
