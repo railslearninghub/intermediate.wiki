@@ -105,7 +105,7 @@ References:
 * [[Slides|/sessions/4/Eficode_Academy_Rails_Intermediate_Session_4.pdf]]
 * [[Session 4 Walkthrough]]
 * [[Exercise 1 - Tag Page|/sessions/4/tag_page_exercise.pdf]]
-* [[Exercise 2 - Boo Covers|/sessions/4/book_covers_exercise.pdf]]
+* [[Exercise 2 - Book Covers|/sessions/4/book_covers_exercise.pdf]]
 
 References:
 
