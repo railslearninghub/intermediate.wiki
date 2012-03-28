@@ -123,4 +123,21 @@ References:
 * [A Brief History of Mock Objects](http://www.mockobjects.com/2009/09/brief-history-of-mock-objects.html)
 
 
+### Session 5: ActionMailer & I18n
+
+* [[Slides|/sessions/5/Eficode_Academy_Rails_Intermediate_Session_5.pdf]]
+* [[Session 5 Walkthrough]]
+* [[Exercise 1 - Reservation email|/sessions/5/reservation_email_exercise.pdf]]
+* [[Exercise 2/Homework - User locale|/sessions/5/homework.pdf]]
+
+References:
+
+* [Rails Guide on ActionMailer](http://guides.rubyonrails.org/action_mailer_basics.html)
+* [Mail Gem](https://github.com/mikel/mail)
+* [ActionMailer API](http://api.rubyonrails.org/classes/ActionMailer/Base.html)
+* [RailsCasts: ActionMailer in Rails 3](http://railscasts.com/episodes/206-action-mailer-in-rails-3)
+* [Rails Guide on I18n](http://guides.rubyonrails.org/i18n.html)
+* [Rails Locale Data Repository](https://github.com/svenfuchs/rails-i18n)
+
+
 
