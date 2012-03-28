@@ -1,4 +1,4 @@
-## ActionMailer (Slide 4)
+# ActionMailer (Slide 4)
 
 Sending emails is a crucial part in most of the modern Web applications today. Rails provides a great support for sending and receiving emails with its _Action Mailer_ framework. _Action Mailer_ uses a [Mail Gem](https://github.com/mikel/mail), which is a Ruby library designed to handle mail operations.
 
@@ -10,7 +10,7 @@ By default, Rails will try to send emails via [SMTP (Simple Mail Transfer Protoc
 
 As you might remember, we have seen a development environment configuration option **config.action_mailer.raise_delivery_errors**, which is set to false. This means we do not care if mailer can't send emails, so we can go ahead and implement our first mailer.
 
-### Generating a mailer
+## Generating a mailer
 
 ActionMailer behaves a lot like an ActionController and shares a lot of the same code. This also means we will use the same patterns as in controllers to define the methods and instance variables making them available to the Mailer views.
 
@@ -27,7 +27,7 @@ Similarly to controllers, the generator creates us stubs for:
 We also want to include a link to login page in an email. However, we would need to postpone it a bit and configure the host. 
 
 
-### Configuring host
+## Configuring host
 
 When using named routes, such as `new_session_path`, Rails will create relative paths. However, in case of an email, we want Rails to generate a full URL to the page. Hence, we need a global configuration of the ActionMailer default host. Let's create our initializer, which will setup this setting. As you remember, initializers are stored in `config/initializers` directory and loaded when Rails bootstraps. So, create a file `config/initializers/setup_mail.rb` with the following contents:
 
@@ -35,7 +35,7 @@ When using named routes, such as `new_session_path`, Rails will create relative 
    
 You might question, how will the hostname work in production? We will fix it later, keep reading!
 
-### Testing and implementing our mailer
+## Testing and implementing our mailer
 
 We will first write our tests for the actual mail delivery. Open `test/functional/user_mailer_test.rb` and put the following code:
 
@@ -112,7 +112,7 @@ The code above is self-descriptive, however, notice we used _.text.erb_ as the f
 Open the browser, sign up and see an email information in the Rails console. It should have headers and other email attributes we defined.
 
 
-### Setting up Gmail
+## Setting up Gmail
 
 So far we haven't really got any email, but only saw them in the console. Since creating a Gmail account is free and easy, we will use it in this session to send our emails.  Let's add these settings to `config/initializers/setup_mail.rb`:
 
@@ -146,7 +146,7 @@ Now, we need to create our Mail interceptor. We will place it under `lib/develop
 Let's test we are getting emails now!
 
 
-### Refactoring configuration settings
+## Refactoring configuration settings
 
 There are several places where we could refactor our code now. The configuration of the _from_ address and the _host_ could be extracted to a separate initializer. This way, we could have different settings for development and production environments. The common way of handling it, is adding a YAML file with application wide settings and creating an initializer, which will load settings and assign to the globally available constant. Since, the YAML file with application settings, will contain passwords, we _must_ not put it to Version Control. Hence, we will only commit a sample setting file and a `.gitignore` line. When other developers cloned this repository, they can create the file themselves or you can find other means to securely share this file.
 
@@ -479,7 +479,7 @@ If you want flash.now, then you do this:
     set_flash_message(:notice, true)
     
     
-### Passing variables to translations
+## Passing variables to translations
 
 Sometime you need to pass a variable to translation to have a dynamic text. You can do it easily by providing a Hash to translation helper:
 
