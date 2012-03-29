@@ -141,7 +141,7 @@ References:
 
 ## Session 6: Security on Rails
 
-* Slides
+* [[Slides|/sessions/6/Eficode_Academy_Rails_Intermediate_Session_6.pdf]]
 * [[Session 6 Walkthrough]]
 * [[Exercise 1: Mass assignment protection|/sessions/6/mass_assignment_exercise.pdf]]
 * [[Exercise 2: Security updates|/sessions/6/security_updates_exercise.pdf]]
