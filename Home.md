@@ -139,5 +139,47 @@ References:
 * [Rails Guide on I18n](http://guides.rubyonrails.org/i18n.html)
 * [Rails Locale Data Repository](https://github.com/svenfuchs/rails-i18n)
 
+## Session 6: Security on Rails
+
+* Slides
+* [[Session 6 Walkthrough]]
+* [[Exercise 1: Mass assignment protection|/sessions/6/mass_assignment_exercise.pdf]]
+* [[Exercise 2: Security updates|/sessions/6/security_updates_exercise.pdf]]
+
+References:
+
+* [Ruby on Rails Security Guide](http://guides.rubyonrails.org/security.html)
+* [The OWASP Top 10, the top ten web security vulnerabilities](https://www.owasp.org/index.php/Top_10_2010-Main)
+
+* [Mass Assignment Security methods](http://api.rubyonrails.org/classes/ActiveModel/MassAssignmentSecurity/ClassMethods.html)
+* [Article about mass assignment security](http://blog.mhartl.com/2008/09/21/mass-assignment-in-rails-applications/)
+* [Github's response to the exploited mass assignment security vulnerability](https://github.com/blog/1068-public-key-security-vulnerability-and-mitigation)
+
+* [Active Record serialization options](http://api.rubyonrails.org/classes/ActiveRecord/Serialization.html)
+
+* [Active Record Session Store](http://api.rubyonrails.org/classes/ActiveRecord/SessionStore.html)
+
+* [Should all web traffic be encrypted?](http://www.codinghorror.com/blog/2012/02/should-all-web-traffic-be-encrypted.html)
+* [Configuring Rails 3 to use HTTPS and SSL](http://www.simonecarletti.com/blog/2011/05/configuring-rails-3-https-ssl/)
+* [SSL on Heroku](https://devcenter.heroku.com/articles/ssl)
+
+* [Cookies in Rails](http://api.rubyonrails.org/classes/ActionDispatch/Cookies.html)
+* [Ruby Base64 Library](http://www.ruby-doc.org/stdlib-1.9.3/libdoc/base64/rdoc/index.html)
+
+* [The Firesheep session hijacking tool](http://codebutler.com/firesheep)
+
+* [SQL Injection Wikipedia article](http://en.wikipedia.org/wiki/SQL_injection)
+* [SQL Injection cheatsheet](http://ferruh.mavituna.com/sql-injection-cheatsheet-oku/)
+* [The Active Record Query Interface (doing SQL in a safe way)](http://guides.rubyonrails.org/active_record_querying.html)
+
+* [Cross-site scripting (XSS) Wikipedia article](http://en.wikipedia.org/wiki/Cross-site_scripting)
+* [XSS Cheatsheet](http://ha.ckers.org/xss.html)
+* [RailsCast: XSS Protection in Rails 3](http://railscasts.com/episodes/204-xss-protection-in-rails-3)
+
+
+* [The Ruby on Rails blog](http://weblog.rubyonrails.org/)
+* [The Ruby on Rails security mailing list](https://groups.google.com/forum/?fromgroups#!forum/rubyonrails-security)
+* [ruby-lang.org news](http://www.ruby-lang.org/en/news/)
+* [ruby-lang.org security page](http://www.ruby-lang.org/en/security/)
 
 
