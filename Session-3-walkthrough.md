@@ -335,7 +335,7 @@ There are also practical issues here. One of them can be clearly seen, if we int
 
 In app/views/reservations/create.js.erb
 
-    $('#reservation-form').hidde();
+    $('#reservation-form').hidden();
 
 When we click the "Reserve" button, what happens? Nothing! There was a JavaScript error but we can't see it anywhere. It does not show up in the console. This can make things really difficult to debug.
 
