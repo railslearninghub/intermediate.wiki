@@ -149,7 +149,7 @@ Run YSlow, and you will see the power of Rails production mode. Our grade is "A"
 
 * Add expires headers in the Web server - Caches the static content to avoid unnecessary HTTP requests on subsequent page views. We do not have to worry about updating our assets and invalidating the cache, as Rails appends a fingerprint to an asset URL. You can verify it by viewing the source of our Books Logo image tag. 
 
-    <img alt="Books" src="/assets/books-f5aa4dd17c02d95ea52cc6ad3cd64b2c.png" width="20px">
+`<img alt="Books" src="/assets/books-f5aa4dd17c02d95ea52cc6ad3cd64b2c.png" width="20px">`
     
 
 On the server side we can use the following Apache or Nginx configurations:
