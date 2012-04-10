@@ -183,3 +183,18 @@ References:
 * [ruby-lang.org security page](http://www.ruby-lang.org/en/security/)
 
 
+## Session 7: Performance and Caching
+
+* [[Slides|/sessions/7/Eficode_Academy_Rails_Intermediate_Session_7.pdf]]
+* [[Session 7 Walkthrough]]
+* [[Homework: Fragment caching|/sessions/7/homework_fragment_caching.pdf]]
+
+References:
+
+* [Heroku config variables](https://devcenter.heroku.com/articles/config-vars)
+* [Profiling Ruby With Google's Perftools](http://www.igvita.com/2009/06/13/profiling-ruby-with-googles-perftools/)
+* [Ruby on Rails Performance Testing Guide](http://guides.rubyonrails.org/performance_testing.html)
+* [Great slideset about Rails performance](http://www.slideshare.net/ihower/rails-performance)
+* [Screencast on Scaling Rails](http://railslab.newrelic.com/scaling-rails)
+* [Ruby on Rails Guide on Caching](http://guides.rubyonrails.org/caching_with_rails.html)
+* [Scaling Rails ScreenCast - Memcached](http://railslab.newrelic.com/2009/02/19/episode-8-memcached)
